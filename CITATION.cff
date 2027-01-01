@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use reluMIP, please cite it as below."
+title: "reluMIP: Open Source Tool for MILP Optimization of ReLU Neural Networks"
+type: software
+authors:
+  - family-names: Lueg
+    given-names: Laurens
+  - family-names: Grimstad
+    given-names: Bjarne
+  - family-names: Mitsos
+    given-names: Alexander
+  - family-names: Schweidtmann
+    given-names: Artur M.
+version: 1.0.0
+date-released: '2021-10-26'
+doi: 10.5281/zenodo.5601907
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.5601907
+    description: Zenodo DOI of the software
+license: MIT
+repository-code: "https://github.com/process-intelligence-research/ReLU_ANN_MILP"
+keywords:
+  - machine learning
+  - mixed-integer programming
+  - ReLU
+  - optimization
