@@ -12,6 +12,8 @@ authors:
   - family-names: Schweidtmann
     given-names: Artur M.
 version: 1.0.0
+date-released: '2021-10-26'
+doi: 10.5281/zenodo.5601907
 identifiers:
   - type: doi
     value: 10.5281/zenodo.5601907
